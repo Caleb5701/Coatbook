@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coatbook · Custom tools for independent pet groomers</title>
+<meta name="description" content="Booking trackers, invoice sheets and reminder tools for independent and mobile pet groomers. Google Sheets or Excel, no monthly fee.">
+<meta property="og:title" content="Coatbook · Custom tools for independent pet groomers">
+<meta property="og:description" content="Booking trackers, invoice sheets and reminder tools for independent groomers. No monthly fee.">
+<meta property="og:image" content="https://coatbook.detsoftware.com/logo.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F6F2}
+a{color:#0F6B5C}a:hover{color:#0A4F44}
+input,select,textarea{font:inherit}
+</style>
+<style>html{scroll-behavior:smooth} @media (max-width:600px){h1{font-size:40px!important}}</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1C2321; background: #F7F6F2; font-size: 16px; line-height: 1.55">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#top" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 24px; color: #1C2321; text-decoration: none; display: flex; align-items: center; gap: 10px"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F6B5C"></rect><rect x="11" y="15" width="42" height="9" rx="3" fill="#FFFFFF"></rect><rect x="12.5" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="18.4" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="24.3" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="30.2" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="36.1" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="42.0" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><rect x="47.9" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"></rect><circle cx="46.5" cy="46.5" r="10.5" fill="#F2B880" stroke="#0F6B5C" stroke-width="3.2"></circle><path d="M41.7 46.7 L45.1 50.1 L51.3 43.7" fill="none" stroke="#0F6B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>Coatbook</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
+<a href="#how" style="color: #1C2321; text-decoration: none">How it works</a>
+<a href="#pricing" style="color: #1C2321; text-decoration: none">Pricing</a>
+<a href="#faq" style="color: #1C2321; text-decoration: none">FAQ</a>
+<a href="#order" style="background: #0F6B5C; color: #FFFFFF; text-decoration: none; padding: 12px 20px; border-radius: 10px; font-weight: 600">Start an order</a>
+</nav>
+</header>
+
+<div style="background: #FCE3CF; color: #5C2A08; text-align: center; padding: 12px 24px; font-weight: 500">Founding groomers: the full Shop Kit free for the first 10 shops, in exchange for 15 minutes of honest feedback. <a href="#order" style="color: #5C2A08; font-weight: 700">Claim a spot</a></div>
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 80px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-weight: 600; color: #0F6B5C; letter-spacing: 0.04em; text-transform: uppercase; font-size: 14px">Custom tools for independent pet groomers</p>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 60px; line-height: 1.05; letter-spacing: -0.02em">Run your grooming shop from one tidy spreadsheet.</h1>
+<p style="margin: 0; font-size: 19px; color: #3B4643; max-width: 540px">Tell us how you book, bill and remember every dog. We build a tracker that fits your shop, in Google Sheets or Excel, delivered in two business days. No subscription. The file is yours.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#pricing" style="background: #0F6B5C; color: #FFFFFF; text-decoration: none; padding: 14px 24px; border-radius: 10px; font-weight: 600">See pricing</a>
+<a href="#how" style="background: #FFFFFF; color: #1C2321; text-decoration: none; padding: 14px 24px; border-radius: 10px; font-weight: 600; border: 1px solid #D9D6CC">How it works</a>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 16px; padding: 20px; box-shadow: 0 12px 32px rgba(28,35,33,0.08)">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px">
+<span style="font-weight: 600">This week’s bookings</span>
+<span style="font-size: 13px; color: #5E6966; background: #F2EFE6; padding: 4px 10px; border-radius: 999px">Sample</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; font-size: 14px">
+<div style="padding: 8px 6px; color: #5E6966; border-bottom: 1px solid #E3E0D6">Pet</div><div style="padding: 8px 6px; color: #5E6966; border-bottom: 1px solid #E3E0D6">Service</div><div style="padding: 8px 6px; color: #5E6966; border-bottom: 1px solid #E3E0D6">When</div><div style="padding: 8px 6px; color: #5E6966; border-bottom: 1px solid #E3E0D6">Notes</div>
+<div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4; font-weight: 600">Biscuit</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Full groom</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Tue 10:00</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Nervous with dryer</div>
+<div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4; font-weight: 600">Juno</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Bath + nails</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Tue 13:30</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4"><span style="background: #FCE3CF; color: #8A3B0B; padding: 2px 8px; border-radius: 6px">Rabies due</span></div>
+<div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4; font-weight: 600">Pepper</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Puppy intro</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">Wed 09:00</div><div style="padding: 10px 6px; border-bottom: 1px solid #F0EDE4">First visit</div>
+<div style="padding: 10px 6px; font-weight: 600">Moose</div><div style="padding: 10px 6px">De-shed</div><div style="padding: 10px 6px">Thu 11:00</div><div style="padding: 10px 6px"><span style="background: #D8EEE9; color: #0A4F44; padding: 2px 8px; border-radius: 6px">Rebook in 6 wks</span></div>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border-top: 1px solid #E3E0D6; border-bottom: 1px solid #E3E0D6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; line-height: 1.1; max-width: 640px">Built around how groomers actually work</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0F6B5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>
+<h3 style="margin: 0; font-size: 20px">Pet profiles that remember</h3>
+<p style="margin: 0; color: #3B4643">Breed, coat notes, temperament, blade lengths and vaccine dates in one row per pet, with expiring vaccines flagged before the appointment.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0F6B5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+<h3 style="margin: 0; font-size: 20px">Rebooking that runs itself</h3>
+<p style="margin: 0; color: #3B4643">Set each pet’s usual interval and get a list of who’s due back this week, ready for you to text or call.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0F6B5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path></svg>
+<h3 style="margin: 0; font-size: 20px">Takings at a glance</h3>
+<p style="margin: 0; color: #3B4643">Services, tips, add-ons and no-shows totalled by day and month, so tax time is a copy-paste instead of a shoebox.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; line-height: 1.1">How it works</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; color: #0F6B5C">1</span><h3 style="margin: 0; font-size: 18px">Pick a package</h3><p style="margin: 0; color: #3B4643">Prices are fixed and shown up front. Pay securely by card through a payment link.</p></div>
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; color: #0F6B5C">2</span><h3 style="margin: 0; font-size: 18px">Tell us about your shop</h3><p style="margin: 0; color: #3B4643">A ten-minute form: how you book now, what you charge, what drives you up the wall.</p></div>
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; color: #0F6B5C">3</span><h3 style="margin: 0; font-size: 18px">Get it in two business days</h3><p style="margin: 0; color: #3B4643">A working file with a step-by-step Start Here guide. One round of changes is included.</p></div>
+<div style="flex: 1 1 240px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 28px; color: #0F6B5C">4</span><h3 style="margin: 0; font-size: 18px">It’s yours for good</h3><p style="margin: 0; color: #3B4643">No monthly fee and no lock-in. Your client list never leaves your hands.</p></div>
+</div>
+</section>
+
+<section id="pricing" style="background: #1C2321; color: #F7F6F2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; line-height: 1.1">Simple, fixed prices</h2>
+<p style="margin: 0; color: #C9CFCC">One-time payment, no monthly fee. Grooming apps typically run $29–$49 a month; the Shop Kit pays for itself in about three to five months and then it’s just yours. Google Sheets or Excel, your choice.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 1 1 300px; min-width: 0; background: #262F2C; border: 1px solid #3A4542; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px">Invoice &amp; Takings Sheet</h3>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$59</p>
+<ul style="margin: 0; padding-left: 20px; color: #C9CFCC; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Branded invoices in one click</li><li>Daily and monthly totals</li><li>Tips, add-ons and no-shows tracked</li></ul>
+<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $59</a>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #F7F6F2; color: #1C2321; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><h3 style="margin: 0; font-size: 20px">Shop Kit</h3><span style="font-size: 13px; font-weight: 600; background: #D8EEE9; color: #0A4F44; padding: 4px 10px; border-radius: 999px">Everything</span></div>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$149</p>
+<ul style="margin: 0; padding-left: 20px; color: #3B4643; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Booking &amp; Client Tracker</li><li>Invoice &amp; Takings Sheet</li><li>Price calculator by size and coat</li><li>No-show and late-cancel log</li></ul>
+<a href="#order" style="background: #0F6B5C; color: #FFFFFF; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $149</a>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #262F2C; border: 1px solid #3A4542; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px">Booking &amp; Client Tracker</h3>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$79</p>
+<ul style="margin: 0; padding-left: 20px; color: #C9CFCC; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Weekly booking view</li><li>Pet profiles with vaccine alerts</li><li>Who’s-due-back rebooking list</li></ul>
+<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $79</a>
+</div>
+</div>
+<div style="border: 1px dashed #4D5A56; border-radius: 16px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 20px">Something more specific? Custom builds from $199</h3><p style="margin: 0; color: #C9CFCC">Mobile van routes, multi-groomer schedules, boarding add-ons. You get a fixed written quote before paying anything.</p></div>
+<a href="#order" style="color: #F7F6F2; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; border: 1px solid #F7F6F2">Ask for a quote</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #A9B2AE">Secure card checkout opens soon. Until then, send your shop details below and we’ll email you a payment link. Delivered in two business days or your money back.</p>
+</div>
+</section>
+
+<section id="order" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; line-height: 1.1">Tell us about your shop</h2>
+<p style="margin: 0; color: #3B4643">Already paid, or want a custom quote? Fill this in and your build starts. Describe how things work; you never need to send your actual client list.</p>
+<ul style="margin: 0; padding-left: 20px; color: #3B4643; display: flex; flex-direction: column; gap: 6px"><li>Two business days from this form</li><li>One round of changes included</li><li>Full refund within 14 days if it doesn’t work as described</li></ul>
+</div>
+<form id="orderForm" style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Your name<input type="text" name="name" required style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Email<input type="email" name="email" required style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"></label>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Package<select name="package" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"><option>Shop Kit ($149)</option><option>Booking &amp; Client Tracker ($79)</option><option>Invoice &amp; Takings Sheet ($59)</option><option>Custom quote</option></select></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Groomers in your shop<select name="size" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"><option>Just me</option><option>2–3</option><option>4 or more</option><option>Mobile van</option></select></label>
+</div>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center"><legend style="font-weight: 500; margin-bottom: 8px">I use</legend>
+<label style="display: flex; gap: 8px; align-items: center; min-height: 44px"><input type="radio" name="app" value="Google Sheets" checked> Google Sheets</label>
+<label style="display: flex; gap: 8px; align-items: center; min-height: 44px"><input type="radio" name="app" value="Excel"> Excel</label>
+<label style="display: flex; gap: 8px; align-items: center; min-height: 44px"><input type="radio" name="app" value="Not sure"> Not sure</label>
+</fieldset>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">How do you take bookings and keep pet notes today?<textarea name="today" rows="3" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; resize: vertical"></textarea></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">What’s the most annoying part of your admin?<textarea name="pain" rows="3" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; resize: vertical"></textarea></label>
+<button type="submit" style="background: #0F6B5C; color: #FFFFFF; border: 0; padding: 14px 24px; border-radius: 10px; font-weight: 600; font-size: 16px; cursor: pointer; align-self: flex-start; min-height: 48px">Send my shop details</button>
+<p id="formNote" role="status" style="margin: 0; color: #3B4643"></p>
+</form>
+</section>
+
+<section id="faq" style="background: #FFFFFF; border-top: 1px solid #E3E0D6">
+<div style="max-width: 860px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 40px; line-height: 1.1">Questions groomers ask</h2>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">Do I need to be good with spreadsheets?</h3><p style="margin: 0; color: #3B4643">No. You type in boxes and pick from drop-downs; the formulas stay out of the way. Every file opens with a plain-English Start Here guide.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">Will it work on my phone or tablet?</h3><p style="margin: 0; color: #3B4643">Yes, through the free Google Sheets or Excel app, so you can check the day’s bookings from the grooming table.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">Is there a monthly fee?</h3><p style="margin: 0; color: #3B4643">Never. You pay once and own the file outright.</p></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 18px">What if I need changes later?</h3><p style="margin: 0; color: #3B4643">Send a note. Later changes get a fixed price before any work starts, and you can always say no.</p></div>
+</div>
+</section>
+
+<footer style="background: #1C2321; color: #C9CFCC">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; font-size: 14px">
+<span><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; color: #F7F6F2; font-size: 18px">Coatbook</span> by DETSoftware · Custom tools for independent pet groomers</span>
+<span style="display: flex; flex-wrap: wrap; gap: 20px"><a href="mailto:CustomerContact@DETSoftware.com" style="color: #C9CFCC">CustomerContact@DETSoftware.com</a><a href="refund.html" style="color: #C9CFCC">Refund policy</a><a href="terms.html" style="color: #C9CFCC">Terms</a></span>
+</div>
+</footer>
+
+</div>
+<script>
+document.getElementById('orderForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target, v = function (n) { var el = f.elements[n]; return el ? (el.value || '') : ''; };
+  var app = (f.querySelector('input[name="app"]:checked') || {}).value || '';
+  var body = 'Name: ' + v('name') + '\nEmail: ' + v('email') + '\nPackage: ' + v('package') + '\nGroomers: ' + v('size') +
+    '\nI use: ' + app + '\n\nHow I book today:\n' + v('today') + '\n\nMost annoying admin:\n' + v('pain');
+  window.location.href = 'mailto:CustomerContact@DETSoftware.com?subject=' + encodeURIComponent('Coatbook order: ' + v('package')) + '&body=' + encodeURIComponent(body);
+  var note = document.getElementById('formNote');
+  note.textContent = 'Your email app should open with your details filled in. Just press Send. If nothing opened, email CustomerContact@DETSoftware.com.';
+});
+</script>
+</body>
+</html>
