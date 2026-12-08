@@ -102,26 +102,26 @@ input,select,textarea{font:inherit}
 <h3 style="margin: 0; font-size: 20px">Invoice &amp; Takings Sheet</h3>
 <p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$59</p>
 <ul style="margin: 0; padding-left: 20px; color: #C9CFCC; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Branded invoices in one click</li><li>Daily and monthly totals</li><li>Tips, add-ons and no-shows tracked</li></ul>
-<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $59</a>
+<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Order for $59</a>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; background: #F7F6F2; color: #1C2321; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><h3 style="margin: 0; font-size: 20px">Shop Kit</h3><span style="font-size: 13px; font-weight: 600; background: #D8EEE9; color: #0A4F44; padding: 4px 10px; border-radius: 999px">Everything</span></div>
 <p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$149</p>
 <ul style="margin: 0; padding-left: 20px; color: #3B4643; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Booking &amp; Client Tracker</li><li>Invoice &amp; Takings Sheet</li><li>Price calculator by size and coat</li><li>No-show and late-cancel log</li></ul>
-<a href="#order" style="background: #0F6B5C; color: #FFFFFF; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $149</a>
+<a href="https://buy.stripe.com/bJe28se5HdsLfRQavWebu00" style="background: #0F6B5C; color: #FFFFFF; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $149</a>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; background: #262F2C; border: 1px solid #3A4542; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
 <h3 style="margin: 0; font-size: 20px">Booking &amp; Client Tracker</h3>
 <p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 44px; line-height: 1">$79</p>
 <ul style="margin: 0; padding-left: 20px; color: #C9CFCC; display: flex; flex-direction: column; gap: 6px; flex-grow: 1"><li>Weekly booking view</li><li>Pet profiles with vaccine alerts</li><li>Who’s-due-back rebooking list</li></ul>
-<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Buy for $79</a>
+<a href="#order" style="background: #F7F6F2; color: #1C2321; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; text-align: center">Order for $79</a>
 </div>
 </div>
 <div style="border: 1px dashed #4D5A56; border-radius: 16px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 420px; min-width: 0"><h3 style="margin: 0 0 4px; font-size: 20px">Something more specific? Custom builds from $199</h3><p style="margin: 0; color: #C9CFCC">Mobile van routes, multi-groomer schedules, boarding add-ons. You get a fixed written quote before paying anything.</p></div>
 <a href="#order" style="color: #F7F6F2; text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; border: 1px solid #F7F6F2">Ask for a quote</a>
 </div>
-<p style="margin: 0; font-size: 14px; color: #A9B2AE">Secure card checkout opens soon. Until then, send your shop details below and we’ll email you a payment link. Delivered in two business days or your money back.</p>
+<p style="margin: 0; font-size: 14px; color: #A9B2AE">Shop Kit checkout is by card through Stripe. For the single sheets, send your shop details below and we’ll email you a secure payment link. Delivered in two business days or your money back.</p>
 </div>
 </section>
 
@@ -137,7 +137,7 @@ input,select,textarea{font:inherit}
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Email<input type="email" name="email" required style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"></label>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 16px">
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Package<select name="package" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"><option>Shop Kit ($149)</option><option>Booking &amp; Client Tracker ($79)</option><option>Invoice &amp; Takings Sheet ($59)</option><option>Custom quote</option></select></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Package<select name="package" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"><option value="Shop Kit ($149)" data-key="shop-kit">Shop Kit ($149)</option><option value="Booking &amp; Client Tracker ($79)" data-key="booking-tracker">Booking &amp; Client Tracker ($79)</option><option value="Invoice &amp; Takings Sheet ($59)" data-key="invoice-takings">Invoice &amp; Takings Sheet ($59)</option><option value="Custom quote" data-key="custom">Custom quote</option></select></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-weight: 500">Groomers in your shop<select name="size" style="padding: 12px; border: 1px solid #C9C5B9; border-radius: 8px; background: #FFFFFF"><option>Just me</option><option>2–3</option><option>4 or more</option><option>Mobile van</option></select></label>
 </div>
 <fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 20px; align-items: center"><legend style="font-weight: 500; margin-bottom: 8px">I use</legend>
@@ -171,6 +171,13 @@ input,select,textarea{font:inherit}
 
 </div>
 <script>
+(function () {
+  var q = new URLSearchParams(location.search), key = q.get('package');
+  if (!key) return;
+  var sel = document.querySelector('select[name="package"]');
+  Array.prototype.forEach.call(sel.options, function (o) { if (o.getAttribute('data-key') === key) sel.value = o.value; });
+  if (q.get('paid')) { var n = document.getElementById('formNote'); if (n) n.textContent = 'Payment received, thank you! Fill this in and your build starts.'; }
+})();
 document.getElementById('orderForm').addEventListener('submit', function (e) {
   e.preventDefault();
   var f = e.target, v = function (n) { var el = f.elements[n]; return el ? (el.value || '') : ''; };

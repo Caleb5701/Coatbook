@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you · Coatbook</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<style>body{margin:0;background:#F7F6F2;color:#1C2321;font:17px/1.6 Inter,Arial,sans-serif}main{max-width:620px;margin:0 auto;padding:40px 22px 64px}
+header a{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;color:#1C2321;text-decoration:none}h1{font-size:38px;line-height:1.1;margin:48px 0 12px}
+.card{background:#fff;border:1px solid #E3E0D6;border-radius:16px;padding:24px;margin-top:24px}ol{padding-left:22px}li{margin:8px 0}
+.btn{display:inline-block;background:#0F6B5C;color:#fff;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:10px;margin-top:8px}.muted{color:#5E6966;font-size:15px}a{color:#0F6B5C}</style></head>
+<body><main><header><a href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="40" height="40" aria-hidden="true"><rect width="40" height="40" aria-hidden="true" rx="15" fill="#0F6B5C"/>
+<rect x="11" y="15" width="42" height="9" rx="3" fill="#FFFFFF"/>
+<rect x="12.5" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="18.4" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="24.3" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="30.2" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="36.1" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="42.0" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/><rect x="47.9" y="21" width="3.4" height="19" rx="1.7" fill="#FFFFFF"/>
+<circle cx="46.5" cy="46.5" r="10.5" fill="#F2B880" stroke="#0F6B5C" stroke-width="3.2"/>
+<path d="M41.7 46.7 L45.1 50.1 L51.3 43.7" fill="none" stroke="#0F6B5C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Coatbook</a></header>
+<h1>Thank you! Your order is in.</h1>
+<p>Stripe has emailed your receipt. One quick step and we start building.</p>
+<div class="card"><ol>
+<li><b>Tell us about your shop.</b> A short form: how you book today, your services and prices, Google Sheets or Excel.</li>
+<li><b>We build it.</b> Your file arrives by email within 2 business days of the form.</li>
+<li><b>Try it, ask for changes.</b> One round of changes is included.</li></ol>
+<a class="btn" id="go" href="index.html?paid=1#order">Tell us about your shop</a></div>
+<p class="muted" style="margin-top:28px">Please don’t send client names or phone numbers; we never need them. Questions: <a href="mailto:CustomerContact@DETSoftware.com">CustomerContact@DETSoftware.com</a></p>
+</main>
+<script>var k=new URLSearchParams(location.search).get('package');if(k)document.getElementById('go').href='index.html?paid=1&package='+encodeURIComponent(k)+'#order';</script>
+</body></html>
